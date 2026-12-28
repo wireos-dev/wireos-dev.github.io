@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WireOS</title>
+<meta name="description" content="WireOS is a research OS for fast experiments in the UX of AI. Every app runs in the cloud, and the browser is its remote display.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="WireOS">
+<meta property="og:description" content="A research OS for fast experiments in the UX of AI. Every app runs in the cloud, and the browser is its remote display.">
+<meta property="og:image" content="https://raw.githubusercontent.com/wireos-dev/media/main/tour-small-v0_4_0.webp">
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #0e1116;
+    color: #e6e8eb;
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    text-align: center;
+  }
+  main { flex: 1; width: 100%; max-width: 820px; padding: 72px 24px 40px; }
+  .logo { width: 88px; height: 88px; }
+  h1 { margin: 20px 0 8px; font-size: 44px; line-height: 1.1; letter-spacing: -0.02em; }
+  p { margin: 0 auto; max-width: 560px; color: #9aa3ad; font-size: 19px; }
+  .actions { margin: 32px 0 48px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .button {
+    display: inline-block; min-width: 150px; padding: 12px 22px; border-radius: 10px;
+    font-weight: 600; text-decoration: none; color: #e6e8eb;
+    background: #161a21; border: 1px solid #262c36;
+  }
+  .button:hover { border-color: #3a4250; }
+  .button.primary { background: #ff9f0a; border-color: #ff9f0a; color: #1a1205; }
+  .button.primary:hover { background: #ffb340; }
+  .clip img {
+    display: block; width: 100%; height: auto; border-radius: 14px;
+    border: 1px solid #262c36; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+  footer { padding: 24px; color: #6b737d; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="favicon.svg" alt="">
+  <h1>WireOS</h1>
+  <p>A research OS for fast experiments in the UX of AI.
+    Every app runs in the cloud, and the browser is its remote display.</p>
+  <div class="actions">
+    <a class="button primary" href="https://demo.wireos.dev">Try the demo</a>
+    <a class="button" href="https://github.com/wireos-dev/wireos">GitHub</a>
+  </div>
+  <a class="clip" href="https://demo.wireos.dev">
+    <img src="https://raw.githubusercontent.com/wireos-dev/media/main/tour-small-v0_4_0.webp"
+      width="700" height="525"
+      alt="A tour of WireOS: the home screen, the calculator, and a card flipped in 3D">
+  </a>
+</main>
+<footer>MIT License</footer>
+</body>
+</html>
