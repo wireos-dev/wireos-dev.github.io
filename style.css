@@ -66,5 +66,8 @@ footer { padding: 24px; color: #8a8f98; font-size: 14px; }
   h1 { font-size: 36px; }
   .tagline { font-size: 22px; }
   p { font-size: 17px; }
+}
+/* Side by side only where each box has room for a line of words. */
+@media (max-width: 760px) {
   .points { grid-template-columns: 1fr; }
 }

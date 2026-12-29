@@ -9,3 +9,7 @@ commit.
 
 Clips and pictures are not kept here: the pages link to them in the
 [media](https://github.com/wireos-dev/media) repository.
+
+GitHub Pages lets a browser keep `style.css` for 10 minutes, so a page
+changed with it could be drawn with the old one: raise the `?v=` after
+`style.css` in all three pages whenever `style.css` changes.
