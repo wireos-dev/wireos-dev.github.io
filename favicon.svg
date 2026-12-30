@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Three stacked layers, back to front. -->
-  <rect width="64" height="64" rx="14" fill="#161a21"/>
-  <rect x="8" y="8" width="30" height="30" rx="7" fill="#3d5a80"/>
-  <rect x="17" y="17" width="30" height="30" rx="7" fill="#8fb3dd"/>
-  <rect x="26" y="26" width="30" height="30" rx="7" fill="#ff9f0a"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 16 16">
+  <title>WireOS</title>
+  <rect width="16" height="16" rx="3.7" fill="#fff"/>
+  <path d="M3 3.753 V8.83 C3 10.943 3.567 12 4.598 12 C6.351 12 6.634 7.232 8 7.232 C9.366 7.232 9.649 12 11.402 12 C12.433 12 13 10.943 13 8.83 V7" fill="none" stroke="#102EFF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="13" cy="3.5" r="1.5" fill="#FF7900"/>
 </svg>
